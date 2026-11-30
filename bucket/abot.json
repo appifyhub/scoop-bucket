@@ -1,19 +1,19 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appifyhub/agent-cli/releases/download/v1.1.0/abot_1.1.0_windows_amd64.zip",
+            "url": "https://github.com/appifyhub/agent-cli/releases/download/v1.2.0/abot_1.2.0_windows_amd64.zip",
             "bin": [
                 "abot.exe"
             ],
-            "hash": "2e972f40f1379a4dd1424ead1df6a0a17f5a05a0026dd075277395d0f86fc1bd"
+            "hash": "0f72595d83e88e0d1cabd565f051e6726dc37f575ce4788a8ca370bbfb4d967b"
         },
         "arm64": {
-            "url": "https://github.com/appifyhub/agent-cli/releases/download/v1.1.0/abot_1.1.0_windows_arm64.zip",
+            "url": "https://github.com/appifyhub/agent-cli/releases/download/v1.2.0/abot_1.2.0_windows_arm64.zip",
             "bin": [
                 "abot.exe"
             ],
-            "hash": "e0060d5315f4cfcefb69ac54346e627838c020f0714391252c2993dcb8bf9cbb"
+            "hash": "ab5ce638ab9ed79fe96bbaf1f7754875c10e87c127659f814ec98b7b7bc592a6"
         }
     },
     "homepage": "https://agent.appifyhub.com",
