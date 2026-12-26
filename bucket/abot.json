@@ -16,7 +16,7 @@
             "hash": "ab5ce638ab9ed79fe96bbaf1f7754875c10e87c127659f814ec98b7b7bc592a6"
         }
     },
-    "homepage": "https://agent.appifyhub.com",
+    "homepage": "https://abot.appifyhub.com",
     "license": "MIT",
-    "description": "Command-line interface for The Agent"
+    "description": "Command-line interface for Abot"
 }
