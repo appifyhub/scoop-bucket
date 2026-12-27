@@ -17,6 +17,6 @@
         }
     },
     "homepage": "https://abot.appifyhub.com",
-    "license": "MIT",
+    "license": "OANAT-1.0",
     "description": "Command-line interface for Abot"
 }
