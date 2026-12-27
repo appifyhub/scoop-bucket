@@ -18,4 +18,4 @@ To add a project, submit a pull request with its manifest in `bucket/<project>.j
 
 ## License
 
-[MIT](LICENSE).
+[Apache-2.0](LICENSE).
